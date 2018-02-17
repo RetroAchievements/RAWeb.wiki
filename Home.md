@@ -81,7 +81,7 @@ MacOS/ Linux:
 	$ cp .env.example .env
 
 1. Enter the credentials of you local database instance
-2. Adjust `APP_URL` (url path to where index.php lies) and `IMAGES_URL` (where images are stored) to match your local setup.
+2. Adjust `APP_URL` (url path to where index.php can be found) and `IMAGES_URL` (where images are stored) to match your local setup.
 
 ### Install dependencies
 
