@@ -101,6 +101,8 @@ _TBD_ (run sql file/migrations and seed)
 
 Please see the contribution guidelines (TBD).
 
+__TBD (fork, run tests, pull request with issue reference)__
+
 ### Backend Development
 
 #### Keep it up to date
