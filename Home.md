@@ -70,7 +70,7 @@ __TBD__
 After installing all required software the site needs to be configured for your local needs.
 A sensible set of default values is included in the environment configuration file (`.env`).
 
-Copy `.env.exmaple` to `.env`.
+Copy `.env.example` to `.env`.
 
 Windows:
 
