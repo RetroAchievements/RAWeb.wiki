@@ -95,9 +95,11 @@ To install all required dependencies run the following commands
 
 ### Database setup
 
-__Database Setup__
-
 _TBD_ (run sql file/migrations and seed)
+
+## Development
+
+Please see the contribution guidelines (TBD).
 
 ### Keep it up to date
 
@@ -115,10 +117,6 @@ Update dependencies themselves:
 Regenerate the autoloader file after making changes to the autoload configuration:
 
 	$ php composer.phar dump-autoload
-
-## Development
-
-Please see the contribution guidelines (TBD).
 
 ### Testing
 
