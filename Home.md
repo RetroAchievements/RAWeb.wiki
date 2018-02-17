@@ -101,7 +101,9 @@ _TBD_ (run sql file/migrations and seed)
 
 Please see the contribution guidelines (TBD).
 
-### Keep it up to date
+### Backend Development
+
+#### Keep it up to date
 
 After pulling commits from the repository there is a chance that composer dependencies were updated as well.
 Run the following commands to stay up to date.
@@ -118,8 +120,16 @@ Regenerate the autoloader file after making changes to the autoload configuratio
 
 	$ php composer.phar dump-autoload
 
-### Testing
+#### Testing
 
 Run the tests by using PHPUnit.
 
 	$ vendor/bin/phpunit 
+
+### Frontend Development
+
+__TBD (install npm dependencies, npm run watch, templating engine?)__
+
+### Chat Development
+
+__TBD (install npm dependencies, run server)__
