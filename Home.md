@@ -45,13 +45,23 @@ To get the site up and running locally follow these steps according to your oper
 
 **Windows**
 
-__TBD__
+__TBD (XAMPP?)__
 
 **MacOS**
 
-__TBD__
+__TBD (brew/laravel valet)__
 
 **Linux**
+
+__TBD__
+
+**Virtual environments**
+
+Docker
+
+__TBD__
+
+Homestead
 
 __TBD__
 
