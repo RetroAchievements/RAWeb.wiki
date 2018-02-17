@@ -10,7 +10,7 @@ Vendor libraries are pulled in by [Composer](https://getcomposer.org/), PHP's ow
 
 Chat is a standalone [Node.js](https://nodejs.org/) application which handles real-time messaging.
 
-__Directory Layout__
+### Directory Layout
 
 Here's a rough overview of what can be found where:
 
@@ -45,25 +45,25 @@ To get the site up and running locally follow these steps according to your loca
 
 **Windows**
 
-__TBD (XAMPP?)__
+_TBD (XAMPP?)_
 
 **MacOS**
 
-__TBD (brew/laravel valet)__
+_TBD (brew/laravel valet)_
 
 **Linux**
 
-__TBD__
+_TBD_
 
 **Virtual environments**
 
 Docker
 
-__TBD__
+_TBD_
 
-Homestead
+Vagrant/Homestead
 
-__TBD__
+_TBD_
 
 ### Configuration
 
@@ -101,7 +101,7 @@ _TBD_ (run sql file/migrations and seed)
 
 Please see the contribution guidelines (TBD).
 
-__TBD (fork, run tests, pull request with issue reference)__
+_TBD (fork, run tests, pull request with issue reference)_
 
 ### Backend Development
 
@@ -130,7 +130,7 @@ Run the tests by using PHPUnit.
 
 ### Frontend Development
 
-__TBD (install npm dependencies, npm run watch, templating engine?)__
+_TBD (install npm dependencies, npm run watch, templating engine?)_
 
 ### Chat Development
 
