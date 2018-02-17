@@ -39,7 +39,7 @@ We highly recommend using an editor/IDE with good PHP/Web Development support.
 
 ## Running the site locally for development
 
-To get the site up and running locally follow these steps according to your operating system.
+To get the site up and running locally follow these steps according to your local environment.
 
 ### Setup
 
