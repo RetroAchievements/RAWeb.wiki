@@ -1,7 +1,3 @@
-Welcome to the RAWeb wiki!
-
-## Getting Started
-
 RAWeb is a "flat" [PHP](http://www.php.net/) project, meaning requests to the server are handled by individual php files within the `public` folder. These files include `lib/bootstrap.php` which takes care of including all function libraries and classes that might be needed for processing requests.
 
 Vendor libraries are pulled in by [Composer](https://getcomposer.org/), PHP's own dependency manager. 
