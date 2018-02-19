@@ -1,8 +1,6 @@
 Please see the contribution guidelines (TBD). -> _TBD (fork, run tests, pull request with issue reference)_
 
-## Backend Development
-
-### Keep it up to date
+## Keep it up to date
 
 After pulling commits from the repository there is a chance that composer dependencies were updated as well.
 Run the following commands to stay up to date.
@@ -19,16 +17,8 @@ Regenerate the autoloader file after making changes to the autoload configuratio
 
 	$ php composer.phar dump-autoload
 
-### Testing
+## Testing
 
 Run the tests by using PHPUnit.
 
 	$ vendor/bin/phpunit 
-
-## Frontend Development
-
-_TBD (install npm dependencies, npm run watch, templating engine?)_
-
-## Chat Development
-
-__TBD (install npm dependencies, run server)__
