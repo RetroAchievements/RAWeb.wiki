@@ -1,4 +1,4 @@
-Please see the contribution guidelines (TBD). -> _TBD (fork, run tests, pull request with issue reference)_
+Please see the [Contribution Guidelines](https://github.com/RetroAchievements/RAWeb/wiki/Contribution-Guidelines).
 
 ## Keep it up to date
 
