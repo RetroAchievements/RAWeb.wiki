@@ -22,6 +22,13 @@ To get the site up and running locally follow these steps according to your loca
 
 _TBD (XAMPP?)_
 
+_php.ini (Usually located at C:/php-7/php.ini)_
+Uncomment the following
+* extension=mysqli (around line 905)
+* extension=pdo_mysql (around line 909)
+* extension=curl (around line 894, needed for Facebook)
+
+
 **MacOS**
 
 _TBD (brew/laravel valet)_
