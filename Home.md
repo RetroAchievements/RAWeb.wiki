@@ -10,13 +10,11 @@ Chat is a standalone [Node.js](https://nodejs.org/) application which handles re
 
 ### Directory Layout
 
-Here's a rough overview of what can be found where:
+Apart from [Laravel's directory structure](https://laravel.com/docs/structure) here's a rough overview of what can be found where:
 
 ```
 /chat -> chat nodejs application
-/database -> initial database setup scripts, migrations & seeds 
 /lib -> bootstrap & main function libraries
 /public -> scripts and assets exposed publicly
-/src -> PHP classes, autoloaded by Composer
-/tests -> unit and acceptance tests run by PHPUnit
+/src -> RA specific PHP classes, autoloaded by Composer
 ```
