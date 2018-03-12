@@ -17,6 +17,14 @@ Regenerate the autoloader file after making changes to the autoload configuratio
 
 	$ php composer.phar dump-autoload
 
+## Seeding the database
+
+To have initial test data at hand or after changing seeds/factories run the following command.
+
+**For local development only**
+
+	$ php artisan migrate:fresh --seed
+
 ## Testing
 
 Run the tests by using PHPUnit.
