@@ -16,7 +16,7 @@ We highly recommend using an editor/IDE with good PHP/Web Development support.
 
 To get the site up and running locally follow these steps according to your local environment.
 
-### Setup
+### Development Environment Setup
 
 **Windows**
 
