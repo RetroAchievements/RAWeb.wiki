@@ -3,17 +3,23 @@
     # clone project to webroot
     git clone git@github.com:retroachievements/RAWeb.git RAWeb
     cd RAWeb
+
     # copy and modify .env file for your local environment
     cp .env.example .env
+
     # install php dependencies
     php composer.phar install
+
     # generate local encryption key
     php artisan key:generate
+
     # setup and install database
     php artisan migrate
     php artisan db:seed
-    # refresh databse
+
+    # refresh database
     php artisan migrate:fresh --seed
+
     # run tests
     vendor/bin/phpunit
 
