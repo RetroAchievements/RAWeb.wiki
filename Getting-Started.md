@@ -1,7 +1,7 @@
 ## Quick Start
 
     # clone project to webroot
-    git clone -b lumen git@github.com:retroachievements/RAWeb.git RAWeb
+    git clone git@github.com:retroachievements/RAWeb.git RAWeb
     cd RAWeb
     # copy and modify .env file for your local environment
     cp .env.example .env
