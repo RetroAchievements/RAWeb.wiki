@@ -7,6 +7,8 @@
     # copy and modify .env file for your local environment (use copy instead of cp command on Windows)
     cp .env.example .env
 
+    # edit and adjust .env file contents (db credentials, app url, for static url use the same as app url)
+
     # install php dependencies
     php composer.phar install
 
