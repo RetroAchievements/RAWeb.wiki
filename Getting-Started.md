@@ -24,7 +24,7 @@
     # refresh database
     php artisan migrate:fresh --seed
 
-    # run acceptance and unit tests
+    # run feature and unit tests
     vendor/bin/phpunit
 
 ## Requirements
