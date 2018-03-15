@@ -4,7 +4,7 @@
     git clone git@github.com:retroachievements/RAWeb.git RAWeb
     cd RAWeb
 
-    # copy and modify .env file for your local environment
+    # copy and modify .env file for your local environment (use copy command on Windows)
     cp .env.example .env
 
     # install php dependencies
