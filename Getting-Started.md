@@ -27,6 +27,9 @@
     # run feature and unit tests
     vendor/bin/phpunit
 
+    # run server (a proper local webserver setup is recommended)
+    php artisan serve
+
 ## Requirements
 
 - [PHP 7.1+](http://php.net/manual/en/)
