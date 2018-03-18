@@ -19,6 +19,8 @@
 
     # setup and install database
     php artisan migrate
+
+    # create fake data
     php artisan db:seed
 
     # refresh database
