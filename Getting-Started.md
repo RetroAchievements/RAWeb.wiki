@@ -1,6 +1,6 @@
-## Quick Start
+_**Parts of this page reference the framework branch that is currently in development. Those steps will not work with the current master branch. The PHP/Mysql setup guide however is universal.**_
 
-_**This section references the framework branch that is currently in development. Those steps will not work with the current master branch.**_
+## Quick Start
 
 _Note: if you don't have PHP / MySQL running on your system yet please follow the setup guide below._
 
