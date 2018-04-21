@@ -56,7 +56,7 @@ To get the site up and running locally follow these steps according to your loca
 
 Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements).
 
-The easiest setup can be provided by using [XAMPP](https://www.apachefriends.org/download.html).
+**[XAMPP](https://www.apachefriends.org/download.html)** provides an easy setup to have PHP and MySQL/MariaDB on your system.
 
 _php.ini (located at C:/php-7/php.ini on Windows)_
 
@@ -65,13 +65,11 @@ Uncomment the following
 * extension=pdo_mysql (around line 909)
 * extension=curl (around line 894, needed for Facebook)
 
-To run the site in a virtual machine you can use Homestead as suggested in the Laravel docs (requires Vagrant).
+To run the site in a virtual machine you can use **Homestead** as suggested in the Laravel docs.
 
-A Docker file is provided in the repository as well if you prefer that option.
+On **Mac** you can also use **[Laravel Valet](https://laravel.com/docs/valet)**.
 
-**MacOS**
-
-Use brew to install the software needed and Laravel Valet to manage your virtual hosts.
+A **[Docker](https://www.docker.com/)** file is provided in the repository as well if you prefer that option.
 
 ### Configuration
 
