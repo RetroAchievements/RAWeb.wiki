@@ -1,5 +1,7 @@
 ## Quick Start
 
+**This section references the framework branch that is currently in development. Those steps will not work with the current master branch**
+
 _Note: if you don't have PHP / MySQL running on your system yet please follow the setup guide below._
 
     # clone project to webroot
