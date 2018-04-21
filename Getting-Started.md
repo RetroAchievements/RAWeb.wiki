@@ -1,5 +1,7 @@
 ## Quick Start
 
+_Note: if you don't have PHP / MySQL running on your system yet please follow the in-depth setup guides below._
+
     # clone project to webroot
     git clone git@github.com:retroachievements/RAWeb.git RAWeb
     cd RAWeb
@@ -52,35 +54,24 @@ To get the site up and running locally follow these steps according to your loca
 
 ### Development Environment Setup
 
-**Windows**
+Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements).
 
-_TBD (XAMPP?)_
+The easiest setup can be provided by using [XAMPP](https://www.apachefriends.org/download.html).
 
-_php.ini (Usually located at C:/php-7/php.ini)_
+_php.ini (located at C:/php-7/php.ini on Windows)_
 
 Uncomment the following
 * extension=mysqli (around line 905)
 * extension=pdo_mysql (around line 909)
 * extension=curl (around line 894, needed for Facebook)
 
+To run the site in a virtual machine you can use Homestead as suggested in the Laravel docs (requires Vagrant).
+
+A Docker file is provided in the repository as well if you prefer that option.
 
 **MacOS**
 
-_TBD (brew/laravel valet)_
-
-**Linux**
-
-_TBD_
-
-**Virtual environments**
-
-Docker
-
-_TBD_
-
-Vagrant/Homestead
-
-_TBD_
+Use brew to install the software needed and Laravel Valet to manage your virtual hosts.
 
 ### Configuration
 
