@@ -1,6 +1,6 @@
 ## Quick Start
 
-_Note: if you don't have PHP / MySQL running on your system yet please follow the in-depth setup guides below._
+_Note: if you don't have PHP / MySQL running on your system yet please follow the setup guide below._
 
     # clone project to webroot
     git clone git@github.com:retroachievements/RAWeb.git RAWeb
