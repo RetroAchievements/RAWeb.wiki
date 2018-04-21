@@ -58,18 +58,18 @@ Please make sure that your system meets [Laravel's requirements](https://laravel
 
 **[XAMPP](https://www.apachefriends.org/download.html)** provides an easy setup to have PHP and MySQL/MariaDB on your system.
 
-_php.ini (located at C:/php-7/php.ini on Windows)_
-
-Uncomment the following
-* extension=mysqli (around line 905)
-* extension=pdo_mysql (around line 909)
-* extension=curl (around line 894, needed for Facebook)
-
 To run the site in a virtual machine you can use **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
 
 On **Mac** you can also use **[Laravel Valet](https://laravel.com/docs/valet)**.
 
 A **[Docker](https://www.docker.com/)** file is provided in the repository as well if you prefer that option.
+
+**XAMPP**
+
+Edit php.ini (located at C:/php-7/php.ini on Windows) and uncomment the following
+* extension=mysqli (around line 905)
+* extension=pdo_mysql (around line 909)
+* extension=curl (around line 894, needed for Facebook)
 
 ### Configuration
 
