@@ -65,7 +65,7 @@ Uncomment the following
 * extension=pdo_mysql (around line 909)
 * extension=curl (around line 894, needed for Facebook)
 
-To run the site in a virtual machine you can use **Homestead** as suggested in the Laravel docs.
+To run the site in a virtual machine you can use **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
 
 On **Mac** you can also use **[Laravel Valet](https://laravel.com/docs/valet)**.
 
