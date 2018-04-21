@@ -1,4 +1,4 @@
-_**Parts of this page reference the framework branch that is currently in development. Those steps will not work with the current master branch. The PHP/Mysql setup guide however is universal.**_
+_**Parts of this page reference the framework branch that is currently in development. Those steps will not work with the current master branch. The [environment setup](https://github.com/RetroAchievements/RAWeb/wiki/Getting-Started#running-the-site-locally-for-development) however is universal.**_
 
 ## Quick Start
 
