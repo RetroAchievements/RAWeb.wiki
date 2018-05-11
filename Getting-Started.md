@@ -104,8 +104,6 @@ _Note: if you don't have PHP / MySQL running on your system yet please follow th
 
 ### Development Environment Setup
 
-Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements). Alternatively you can run the site in a virtual machine, **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
-
-On **Mac** you can also use **[Laravel Valet](https://laravel.com/docs/valet)**.
+Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements), on **Mac** you can also use **[Laravel Valet](https://laravel.com/docs/valet)**. Alternatively you can run the site in a virtual machine e.g. **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
 
 A **[Docker](https://www.docker.com/)** file will be provided in the repository as well if you prefer that option.
