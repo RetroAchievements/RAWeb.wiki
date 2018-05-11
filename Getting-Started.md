@@ -71,7 +71,7 @@ _**The framework branch is currently in development. Those steps will not work w
 _Note: if you don't have PHP / MySQL running on your system yet please follow the setup guide below._
 
     # clone project to webroot
-    git clone git@github.com:retroachievements/RAWeb.git RAWeb
+    git clone -b framework git@github.com:retroachievements/RAWeb.git RAWeb
     cd RAWeb
 
     # copy and modify .env file for your local environment
