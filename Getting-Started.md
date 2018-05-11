@@ -1,41 +1,3 @@
-_**Parts of this page reference the framework branch that is currently in development. Those steps will not work with the current master branch. The [environment setup](https://github.com/RetroAchievements/RAWeb/wiki/Getting-Started#running-the-site-locally-for-development) however is universal.**_
-
-## Quick Start
-
-_Note: if you don't have PHP / MySQL running on your system yet please follow the setup guide below._
-
-    # clone project to webroot
-    git clone git@github.com:retroachievements/RAWeb.git RAWeb
-    cd RAWeb
-
-    # copy and modify .env file for your local environment
-    # (use copy instead of cp command on Windows)
-    cp .env.example .env
-
-    # edit and adjust .env file contents 
-    # (db credentials, app url, for static url use the same as app url)
-
-    # install php dependencies
-    php composer.phar install
-
-    # generate local encryption key
-    php artisan key:generate
-
-    # setup and install database
-    php artisan migrate
-
-    # create fake data
-    php artisan db:seed
-
-    # refresh database
-    php artisan migrate:fresh --seed
-
-    # run feature and unit tests
-    vendor/bin/phpunit
-
-    # run server (a proper local webserver setup is recommended)
-    php artisan serve
-
 ## Requirements
 
 - [PHP 7.1+](http://php.net/manual/en/)
@@ -100,7 +62,45 @@ To install all required dependencies run the following commands
 
 _TBD_ (run sql file/migrations and seed)
 
-### Upcoming: Development Environment Setup (Laravel)
+_**Parts of this page reference the framework branch that is currently in development. Those steps will not work with the current master branch. The [environment setup](https://github.com/RetroAchievements/RAWeb/wiki/Getting-Started#running-the-site-locally-for-development) however is universal.**_
+
+## WIP framework branch: Quick Start
+
+_Note: if you don't have PHP / MySQL running on your system yet please follow the setup guide below._
+
+    # clone project to webroot
+    git clone git@github.com:retroachievements/RAWeb.git RAWeb
+    cd RAWeb
+
+    # copy and modify .env file for your local environment
+    # (use copy instead of cp command on Windows)
+    cp .env.example .env
+
+    # edit and adjust .env file contents 
+    # (db credentials, app url, for static url use the same as app url)
+
+    # install php dependencies
+    php composer.phar install
+
+    # generate local encryption key
+    php artisan key:generate
+
+    # setup and install database
+    php artisan migrate
+
+    # create fake data
+    php artisan db:seed
+
+    # refresh database
+    php artisan migrate:fresh --seed
+
+    # run feature and unit tests
+    vendor/bin/phpunit
+
+    # run server (a proper local webserver setup is recommended)
+    php artisan serve
+
+### WIP framework branch: Development Environment Setup
 
 Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements). Alternatively you can run the site in a virtual machine, **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
 
