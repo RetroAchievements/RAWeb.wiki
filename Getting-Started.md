@@ -62,9 +62,11 @@ To install all required dependencies run the following commands
 
 _TBD_ (run sql file/migrations and seed)
 
-_**Parts of this page reference the framework branch that is currently in development. Those steps will not work with the current master branch. The [environment setup](https://github.com/RetroAchievements/RAWeb/wiki/Getting-Started#running-the-site-locally-for-development) however is universal.**_
+## WIP framework branch
 
-## WIP framework branch: Quick Start
+_**The framework branch is currently in development. Those steps will not work with the current master branch. The [environment setup](https://github.com/RetroAchievements/RAWeb/wiki/Getting-Started#running-the-site-locally-for-development) however is universal.**_
+
+### Quick Start
 
 _Note: if you don't have PHP / MySQL running on your system yet please follow the setup guide below._
 
@@ -100,7 +102,7 @@ _Note: if you don't have PHP / MySQL running on your system yet please follow th
     # run server (a proper local webserver setup is recommended)
     php artisan serve
 
-### WIP framework branch: Development Environment Setup
+### Development Environment Setup
 
 Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements). Alternatively you can run the site in a virtual machine, **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
 
