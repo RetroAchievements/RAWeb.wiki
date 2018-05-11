@@ -56,15 +56,7 @@ To get the site up and running locally follow these steps according to your loca
 
 ### Development Environment Setup
 
-Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements).
-
 **[XAMPP](https://www.apachefriends.org/download.html)** provides an easy setup to have PHP and MySQL/MariaDB on your system.
-
-To run the site in a virtual machine you can use **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
-
-On **Mac** you can also use **[Laravel Valet](https://laravel.com/docs/valet)**.
-
-A **[Docker](https://www.docker.com/)** file is provided in the repository as well if you prefer that option.
 
 **XAMPP**
 
@@ -107,3 +99,11 @@ To install all required dependencies run the following commands
 ### Database setup
 
 _TBD_ (run sql file/migrations and seed)
+
+### Upcoming: Development Environment Setup (Laravel)
+
+Please make sure that your system meets [Laravel's requirements](https://laravel.com/docs/5.6/installation#server-requirements). Alternatively you can run the site in a virtual machine, **[Homestead](https://laravel.com/docs/homestead)** as suggested in the Laravel docs.
+
+On **Mac** you can also use **[Laravel Valet](https://laravel.com/docs/valet)**.
+
+A **[Docker](https://www.docker.com/)** file will be provided in the repository as well if you prefer that option.
