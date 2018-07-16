@@ -18,7 +18,3 @@ Here's a rough overview of what can be found where:
 ```
 
 ### Upcoming: Migrating the project to Laravel
-
-This is a work in progress and being worked on in the [framework branch](https://github.com/RetroAchievements/RAWeb/tree/framework).
-
-**For contributors:** please stick to the master branch for now until the framework branch is ready. This will require a fresh local setup eventually.
