@@ -1,1 +1,1 @@
-_TBD (fork, run tests, pull request with issue reference)_
+_TBD (fork, feature branch, pull request to develop branch, issue reference)_
