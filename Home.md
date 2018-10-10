@@ -16,5 +16,3 @@ Here's a rough overview of what can be found where:
 /public -> scripts and assets exposed publicly
 /src -> RA specific PHP classes, autoloaded by Composer
 ```
-
-### Upcoming: Migrating the project to Laravel
