@@ -48,6 +48,10 @@ Adjust the contents of `.env` to match your local setup, the most important ones
 2. `APP_URL`: url path to where index.php can be found
 3. `APP_STATIC_URL`: url to where static assets, like images, are stored. most likely the same as `APP_URL` in a local environment
 
+### Add asset
+
+Download http://retroachievements.org/bin/ra-web-v1-media.zip and add files to the respective folders in `public`.
+
 ### Install dependencies
 
 First, the PHP dependencies have to be installed by using Composer. `composer.phar` is included and held up to date within the repository.
