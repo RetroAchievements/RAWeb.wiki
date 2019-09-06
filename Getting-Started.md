@@ -25,7 +25,7 @@ To get the site up and running locally follow these steps according to your loca
 Edit php.ini (located at C:/php-7/php.ini on Windows) and uncomment the following
 * extension=mysqli (around line 905)
 * extension=pdo_mysql (around line 909)
-* extension=curl (around line 894, needed for Facebook)
+* extension=curl (around line 894)
 
 ### Configuration
 
