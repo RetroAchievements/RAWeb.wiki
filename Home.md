@@ -1,6 +1,6 @@
 RAWeb is a "flat" [PHP](http://www.php.net/) project, meaning requests to the server are handled by individual php files within the `public` folder. These files include `lib/bootstrap.php` which takes care of including all function libraries and classes that might be needed for processing requests.
 
-Vendor libraries are pulled in using [Composer](https://getcomposer.org/), PHP's own dependency manager. 
+Vendor libraries are pulled in using the [Composer](https://getcomposer.org/) PHP dependency manager. 
 
 [MySQL](https://dev.mysql.com/doc/refman/5.6/en/) is used as database engine.
 
